@@ -1,0 +1,4 @@
+target
+.claude/blackboard.db
+.claude/blackboard.db-shm
+.claude/blackboard.db-wal
